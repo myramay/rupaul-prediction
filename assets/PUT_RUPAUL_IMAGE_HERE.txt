@@ -1,0 +1,6 @@
+Place a photo of RuPaul named rupaul.jpg in this folder.
+
+The app will automatically display it as the hero image.
+If the file is missing, a crown emoji placeholder is shown instead.
+
+Recommended: a portrait-orientation photo, ideally 400x500px or similar.

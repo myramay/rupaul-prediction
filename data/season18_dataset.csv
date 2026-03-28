@@ -1,0 +1,61 @@
+queen_name,season,episode,placement,score,running_score,is_winner
+Darlene Mitchell,18,1,SAFE,1,1,0
+Darlene Mitchell,18,2,SAFE,1,2,0
+Darlene Mitchell,18,3,SAFE,1,3,0
+Darlene Mitchell,18,4,SAFE,1,4,0
+Darlene Mitchell,18,5,SAFE,1,5,0
+Darlene Mitchell,18,7,SAFE,1,6,0
+Darlene Mitchell,18,8,SAFE,1,7,0
+Darlene Mitchell,18,9,SAFE,1,8,0
+Darlene Mitchell,18,10,SAFE,1,9,0
+Darlene Mitchell,18,11,WIN,3,12,0
+Darlene Mitchell,18,12,SAFE,1,13,0
+Darlene Mitchell,18,13,SAFE,1,14,0
+Juicy Love Dion,18,1,SAFE,1,1,0
+Juicy Love Dion,18,2,SAFE,1,2,0
+Juicy Love Dion,18,3,WIN,3,5,0
+Juicy Love Dion,18,4,SAFE,1,6,0
+Juicy Love Dion,18,5,WIN,3,9,0
+Juicy Love Dion,18,7,BTM,-1,8,0
+Juicy Love Dion,18,8,SAFE,1,9,0
+Juicy Love Dion,18,9,BTM,-1,8,0
+Juicy Love Dion,18,10,SAFE,1,9,0
+Juicy Love Dion,18,11,BTM,-1,8,0
+Juicy Love Dion,18,12,SAFE,1,9,0
+Juicy Love Dion,18,13,SAFE,1,10,0
+Myki Meeks,18,1,SAFE,1,1,0
+Myki Meeks,18,2,SAFE,1,2,0
+Myki Meeks,18,3,SAFE,1,3,0
+Myki Meeks,18,4,SAFE,1,4,0
+Myki Meeks,18,6,BTM,-1,3,0
+Myki Meeks,18,7,WIN,3,6,0
+Myki Meeks,18,8,SAFE,1,7,0
+Myki Meeks,18,9,SAFE,1,8,0
+Myki Meeks,18,10,SAFE,1,9,0
+Myki Meeks,18,11,SAFE,1,10,0
+Myki Meeks,18,12,WIN,3,13,0
+Myki Meeks,18,13,WIN,3,16,0
+Nini Coco,18,1,WIN,3,3,0
+Nini Coco,18,2,SAFE,1,4,0
+Nini Coco,18,3,SAFE,1,5,0
+Nini Coco,18,4,SAFE,1,6,0
+Nini Coco,18,5,SAFE,1,7,0
+Nini Coco,18,7,SAFE,1,8,0
+Nini Coco,18,8,WIN,3,11,0
+Nini Coco,18,9,SAFE,1,12,0
+Nini Coco,18,10,SAFE,1,13,0
+Nini Coco,18,11,SAFE,1,14,0
+Nini Coco,18,12,BTM,-1,13,0
+Nini Coco,18,13,BTM,-1,12,0
+Jane Don't,18,1,SAFE,1,1,0
+Jane Don't,18,2,WIN,3,4,0
+Jane Don't,18,3,SAFE,1,5,0
+Jane Don't,18,4,SAFE,1,6,0
+Jane Don't,18,6,HIGH,2,8,0
+Jane Don't,18,7,SAFE,1,9,0
+Jane Don't,18,8,SAFE,1,10,0
+Jane Don't,18,9,WIN,3,13,0
+Jane Don't,18,10,WIN,3,16,0
+Jane Don't,18,11,SAFE,1,17,0
+Jane Don't,18,12,SAFE,1,18,0
+Jane Don't,18,13,ELIM,-2,16,0

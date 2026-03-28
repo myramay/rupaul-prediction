@@ -1,0 +1,364 @@
+queen_name,season,episode,placement,score,running_score,is_winner
+Gottmik,13,1,SAFE,1,1,0
+Gottmik,13,2,SAFE,1,2,0
+Gottmik,13,4,SAFE,1,3,0
+Gottmik,13,5,WIN,3,6,0
+Gottmik,13,6,SAFE,1,7,0
+Gottmik,13,7,SAFE,1,8,0
+Gottmik,13,8,SAFE,1,9,0
+Gottmik,13,9,WIN,3,12,0
+Gottmik,13,10,SAFE,1,13,0
+Gottmik,13,11,SAFE,1,14,0
+Gottmik,13,12,SAFE,1,15,0
+Gottmik,13,13,SAFE,1,16,0
+Gottmik,13,14,SAFE,1,17,0
+Kandy Muse,13,1,SAFE,1,1,0
+Kandy Muse,13,2,SAFE,1,2,0
+Kandy Muse,13,4,SAFE,1,3,0
+Kandy Muse,13,5,SAFE,1,4,0
+Kandy Muse,13,6,BTM,-1,3,0
+Kandy Muse,13,7,SAFE,1,4,0
+Kandy Muse,13,8,BTM,-1,3,0
+Kandy Muse,13,9,SAFE,1,4,0
+Kandy Muse,13,10,SAFE,1,5,0
+Kandy Muse,13,11,SAFE,1,6,0
+Kandy Muse,13,12,WIN,3,9,0
+Kandy Muse,13,13,BTM,-1,8,0
+Kandy Muse,13,14,SAFE,1,9,0
+Olivia Lux,13,1,SAFE,1,1,0
+Olivia Lux,13,2,HIGH,2,3,0
+Olivia Lux,13,4,SAFE,1,4,0
+Olivia Lux,13,5,SAFE,1,5,0
+Olivia Lux,13,6,WIN,3,8,0
+Olivia Lux,13,7,WIN,3,11,0
+Olivia Lux,13,8,SAFE,1,12,0
+Olivia Lux,13,9,SAFE,1,13,0
+Olivia Lux,13,10,BTM,-1,12,0
+Olivia Lux,13,11,SAFE,1,13,0
+Olivia Lux,13,12,SAFE,1,14,0
+Olivia Lux,13,13,ELIM,-2,12,0
+Rosé,13,3,HIGH,2,2,0
+Rosé,13,4,SAFE,1,3,0
+Rosé,13,5,SAFE,1,4,0
+Rosé,13,6,SAFE,1,5,0
+Rosé,13,7,SAFE,1,6,0
+Rosé,13,8,WIN,3,9,0
+Rosé,13,9,SAFE,1,10,0
+Rosé,13,10,SAFE,1,11,0
+Rosé,13,11,WIN,3,14,0
+Rosé,13,12,SAFE,1,15,0
+Rosé,13,13,WIN,3,18,0
+Rosé,13,14,SAFE,1,19,0
+Symone,13,1,SAFE,1,1,1
+Symone,13,2,WIN,3,4,1
+Symone,13,4,WIN,3,7,1
+Symone,13,5,SAFE,1,8,1
+Symone,13,6,SAFE,1,9,1
+Symone,13,7,SAFE,1,10,1
+Symone,13,8,BTM,-1,9,1
+Symone,13,9,SAFE,1,10,1
+Symone,13,10,WIN,3,13,1
+Symone,13,11,WIN,3,16,1
+Symone,13,12,BTM,-1,15,1
+Symone,13,13,SAFE,1,16,1
+Symone,13,14,SAFE,1,17,1
+Lady Camden,14,2,SAFE,1,1,0
+Lady Camden,14,3,SAFE,1,2,0
+Lady Camden,14,4,SAFE,1,3,0
+Lady Camden,14,5,SAFE,1,4,0
+Lady Camden,14,6,SAFE,1,5,0
+Lady Camden,14,7,WIN,3,8,0
+Lady Camden,14,8,SAFE,1,9,0
+Lady Camden,14,9,SAFE,1,10,0
+Lady Camden,14,10,BTM,-1,9,0
+Lady Camden,14,11,SAFE,1,10,0
+Lady Camden,14,12,WIN,3,13,0
+Lady Camden,14,13,SAFE,1,14,0
+Lady Camden,14,14,WIN,3,17,0
+Willow Pill,14,1,SAFE,1,1,1
+Willow Pill,14,3,WIN,3,4,1
+Willow Pill,14,4,SAFE,1,5,1
+Willow Pill,14,5,SAFE,1,6,1
+Willow Pill,14,6,SAFE,1,7,1
+Willow Pill,14,7,SAFE,1,8,1
+Willow Pill,14,8,SAFE,1,9,1
+Willow Pill,14,9,SAFE,1,10,1
+Willow Pill,14,10,BTM,-1,9,1
+Willow Pill,14,11,SAFE,1,10,1
+Willow Pill,14,12,SAFE,1,11,1
+Willow Pill,14,13,SAFE,1,12,1
+Willow Pill,14,14,BTM,-1,11,1
+Anetra,15,1,WIN,3,3,0
+Anetra,15,2,SAFE,1,4,0
+Anetra,15,3,SAFE,1,5,0
+Anetra,15,4,SAFE,1,6,0
+Anetra,15,5,SAFE,1,7,0
+Anetra,15,6,SAFE,1,8,0
+Anetra,15,7,BTM,-1,7,0
+Anetra,15,8,SAFE,1,8,0
+Anetra,15,9,SAFE,1,9,0
+Anetra,15,10,BTM,-1,8,0
+Anetra,15,11,WIN,3,11,0
+Anetra,15,12,WIN,3,14,0
+Anetra,15,13,BTM,-1,13,0
+Sasha Colby,15,1,SAFE,1,1,1
+Sasha Colby,15,2,WIN,3,4,1
+Sasha Colby,15,3,SAFE,1,5,1
+Sasha Colby,15,4,SAFE,1,6,1
+Sasha Colby,15,5,SAFE,1,7,1
+Sasha Colby,15,6,SAFE,1,8,1
+Sasha Colby,15,7,SAFE,1,9,1
+Sasha Colby,15,8,WIN,3,12,1
+Sasha Colby,15,9,WIN,3,15,1
+Sasha Colby,15,10,SAFE,1,16,1
+Sasha Colby,15,11,SAFE,1,17,1
+Sasha Colby,15,12,SAFE,1,18,1
+Sasha Colby,15,13,WIN,3,21,1
+Amanda Tori Meating,16,1,SAFE,1,1,0
+Amanda Tori Meating,16,3,SAFE,1,2,0
+Amanda Tori Meating,16,4,SAFE,1,3,0
+Amanda Tori Meating,16,5,ELIM,-2,1,0
+Dawn,16,1,SAFE,1,1,0
+Dawn,16,3,SAFE,1,2,0
+Dawn,16,4,SAFE,1,3,0
+Dawn,16,5,SAFE,1,4,0
+Dawn,16,6,SAFE,1,5,0
+Dawn,16,7,SAFE,1,6,0
+Dawn,16,8,SAFE,1,7,0
+Dawn,16,9,SAFE,1,8,0
+Dawn,16,10,SAFE,1,9,0
+Dawn,16,11,SAFE,1,10,0
+Dawn,16,12,ELIM,-2,8,0
+Geneva Karr,16,2,HIGH,2,2,0
+Geneva Karr,16,3,BTM,-1,1,0
+Geneva Karr,16,4,BTM,-1,0,0
+Geneva Karr,16,5,WIN,3,3,0
+Geneva Karr,16,6,ELIM,-2,1,0
+Hershii LiqCour-Jete,16,2,SAFE,1,1,0
+Hershii LiqCour-Jete,16,3,ELIM,-2,-1,0
+Megami,16,2,SAFE,1,1,0
+Megami,16,3,SAFE,1,2,0
+Megami,16,4,SAFE,1,3,0
+Megami,16,5,WIN,3,6,0
+Megami,16,6,SAFE,1,7,0
+Megami,16,7,ELIM,-2,5,0
+Mhi'ya Iman Le'Paige,16,2,SAFE,1,1,0
+Mhi'ya Iman Le'Paige,16,3,SAFE,1,2,0
+Mhi'ya Iman Le'Paige,16,4,SAFE,1,3,0
+Mhi'ya Iman Le'Paige,16,5,WIN,3,6,0
+Mhi'ya Iman Le'Paige,16,6,BTM,-1,5,0
+Mhi'ya Iman Le'Paige,16,7,BTM,-1,4,0
+Mhi'ya Iman Le'Paige,16,8,SAFE,1,5,0
+Mhi'ya Iman Le'Paige,16,9,BTM,-1,4,0
+Mhi'ya Iman Le'Paige,16,10,SAFE,1,5,0
+Mhi'ya Iman Le'Paige,16,11,ELIM,-2,3,0
+Mirage,16,1,SAFE,1,1,0
+Mirage,16,3,SAFE,1,2,0
+Mirage,16,4,ELIM,-2,0,0
+Morphine Love Dion,16,1,SAFE,1,1,0
+Morphine Love Dion,16,3,SAFE,1,2,0
+Morphine Love Dion,16,4,SAFE,1,3,0
+Morphine Love Dion,16,5,SAFE,1,4,0
+Morphine Love Dion,16,6,SAFE,1,5,0
+Morphine Love Dion,16,7,SAFE,1,6,0
+Morphine Love Dion,16,8,BTM,-1,5,0
+Morphine Love Dion,16,9,SAFE,1,6,0
+Morphine Love Dion,16,10,HIGH,2,8,0
+Morphine Love Dion,16,11,BTM,-1,7,0
+Morphine Love Dion,16,12,BTM,-1,6,0
+Morphine Love Dion,16,13,ELIM,-2,4,0
+Morphine Love Dion,16,14,HIGH,2,6,0
+Nymphia Wind,16,2,SAFE,1,1,1
+Nymphia Wind,16,3,WIN,3,4,1
+Nymphia Wind,16,4,SAFE,1,5,1
+Nymphia Wind,16,5,WIN,3,8,1
+Nymphia Wind,16,6,SAFE,1,9,1
+Nymphia Wind,16,7,SAFE,1,10,1
+Nymphia Wind,16,8,SAFE,1,11,1
+Nymphia Wind,16,9,SAFE,1,12,1
+Nymphia Wind,16,10,SAFE,1,13,1
+Nymphia Wind,16,11,SAFE,1,14,1
+Nymphia Wind,16,12,SAFE,1,15,1
+Nymphia Wind,16,13,SAFE,1,16,1
+Nymphia Wind,16,14,WIN,3,19,1
+Plane Jane,16,2,WIN,3,3,0
+Plane Jane,16,3,SAFE,1,4,0
+Plane Jane,16,4,SAFE,1,5,0
+Plane Jane,16,5,SAFE,1,6,0
+Plane Jane,16,6,SAFE,1,7,0
+Plane Jane,16,7,SAFE,1,8,0
+Plane Jane,16,8,WIN,3,11,0
+Plane Jane,16,9,SAFE,1,12,0
+Plane Jane,16,10,SAFE,1,13,0
+Plane Jane,16,11,SAFE,1,14,0
+Plane Jane,16,12,WIN,3,17,0
+Plane Jane,16,13,WIN,3,20,0
+Plane Jane,16,14,BTM,-1,19,0
+Plasma,16,2,SAFE,1,1,0
+Plasma,16,3,SAFE,1,2,0
+Plasma,16,4,WIN,3,5,0
+Plasma,16,5,SAFE,1,6,0
+Plasma,16,6,SAFE,1,7,0
+Plasma,16,7,WIN,3,10,0
+Plasma,16,8,SAFE,1,11,0
+Plasma,16,9,ELIM,-2,9,0
+Q,16,1,HIGH,2,2,0
+Q,16,3,SAFE,1,3,0
+Q,16,4,SAFE,1,4,0
+Q,16,5,BTM,-1,3,0
+Q,16,6,WIN,3,6,0
+Q,16,7,SAFE,1,7,0
+Q,16,8,SAFE,1,8,0
+Q,16,9,WIN,3,11,0
+Q,16,10,SAFE,1,12,0
+Q,16,11,SAFE,1,13,0
+Q,16,12,SAFE,1,14,0
+Q,16,13,SAFE,1,15,0
+Q,16,14,ELIM,-2,13,0
+Sapphira Cristal,16,1,WIN,3,3,0
+Sapphira Cristal,16,3,SAFE,1,4,0
+Sapphira Cristal,16,4,SAFE,1,5,0
+Sapphira Cristal,16,5,SAFE,1,6,0
+Sapphira Cristal,16,6,SAFE,1,7,0
+Sapphira Cristal,16,7,SAFE,1,8,0
+Sapphira Cristal,16,8,SAFE,1,9,0
+Sapphira Cristal,16,9,SAFE,1,10,0
+Sapphira Cristal,16,10,WIN,3,13,0
+Sapphira Cristal,16,11,WIN,3,16,0
+Sapphira Cristal,16,12,WIN,3,19,0
+Sapphira Cristal,16,13,BTM,-1,18,0
+Sapphira Cristal,16,14,SAFE,1,19,0
+Xunami Muse,16,1,SAFE,1,1,0
+Xunami Muse,16,3,SAFE,1,2,0
+Xunami Muse,16,4,SAFE,1,3,0
+Xunami Muse,16,5,SAFE,1,4,0
+Xunami Muse,16,6,SAFE,1,5,0
+Xunami Muse,16,7,SAFE,1,6,0
+Xunami Muse,16,8,ELIM,-2,4,0
+Acacia Forgot,17,1,BTM,-1,-1,0
+Acacia Forgot,17,2,SAFE,1,0,0
+Acacia Forgot,17,3,SAFE,1,1,0
+Acacia Forgot,17,4,SAFE,1,2,0
+Acacia Forgot,17,5,SAFE,1,3,0
+Acacia Forgot,17,6,SAFE,1,4,0
+Acacia Forgot,17,7,ELIM,-2,2,0
+Arrietty,17,1,SAFE,1,1,0
+Arrietty,17,3,SAFE,1,2,0
+Arrietty,17,4,SAFE,1,3,0
+Arrietty,17,5,BTM,-1,2,0
+Arrietty,17,6,WIN,3,5,0
+Arrietty,17,7,SAFE,1,6,0
+Arrietty,17,8,SAFE,1,7,0
+Arrietty,17,9,SAFE,1,8,0
+Arrietty,17,10,ELIM,-2,6,0
+Crystal Envy,17,2,HIGH,2,2,0
+Crystal Envy,17,3,SAFE,1,3,0
+Crystal Envy,17,4,SAFE,1,4,0
+Crystal Envy,17,5,SAFE,1,5,0
+Crystal Envy,17,6,SAFE,1,6,0
+Crystal Envy,17,7,ELIM,-2,4,0
+Hormona Lisa,17,2,BTM,-1,-1,0
+Hormona Lisa,17,3,SAFE,1,0,0
+Hormona Lisa,17,4,SAFE,1,1,0
+Hormona Lisa,17,5,SAFE,1,2,0
+Hormona Lisa,17,6,ELIM,-2,0,0
+Jewels Sparkles,17,1,HIGH,2,2,0
+Jewels Sparkles,17,3,SAFE,1,3,0
+Jewels Sparkles,17,4,SAFE,1,4,0
+Jewels Sparkles,17,5,SAFE,1,5,0
+Jewels Sparkles,17,6,SAFE,1,6,0
+Jewels Sparkles,17,7,SAFE,1,7,0
+Jewels Sparkles,17,8,SAFE,1,8,0
+Jewels Sparkles,17,9,WIN,3,11,0
+Jewels Sparkles,17,10,BTM,-1,10,0
+Jewels Sparkles,17,11,SAFE,1,11,0
+Jewels Sparkles,17,12,SAFE,1,12,0
+Jewels Sparkles,17,13,BTM,-1,11,0
+Jewels Sparkles,17,14,WIN,3,14,0
+Joella,17,1,SAFE,1,1,0
+Joella,17,3,BTM,-1,0,0
+Joella,17,4,ELIM,-2,-2,0
+Kori King,17,2,SAFE,1,1,0
+Kori King,17,3,SAFE,1,2,0
+Kori King,17,4,BTM,-1,1,0
+Kori King,17,5,SAFE,1,2,0
+Kori King,17,6,SAFE,1,3,0
+Kori King,17,7,SAFE,1,4,0
+Kori King,17,8,BTM,-1,3,0
+Kori King,17,9,ELIM,-2,1,0
+Lana Ja'Rae,17,2,SAFE,1,1,0
+Lana Ja'Rae,17,3,SAFE,1,2,0
+Lana Ja'Rae,17,4,SAFE,1,3,0
+Lana Ja'Rae,17,5,SAFE,1,4,0
+Lana Ja'Rae,17,6,BTM,-1,3,0
+Lana Ja'Rae,17,7,BTM,-1,2,0
+Lana Ja'Rae,17,8,SAFE,1,3,0
+Lana Ja'Rae,17,9,SAFE,1,4,0
+Lana Ja'Rae,17,10,SAFE,1,5,0
+Lana Ja'Rae,17,11,BTM,-1,4,0
+Lana Ja'Rae,17,12,ELIM,-2,2,0
+Lexi Love,17,2,WIN,3,3,0
+Lexi Love,17,3,SAFE,1,4,0
+Lexi Love,17,4,SAFE,1,5,0
+Lexi Love,17,5,SAFE,1,6,0
+Lexi Love,17,6,SAFE,1,7,0
+Lexi Love,17,7,SAFE,1,8,0
+Lexi Love,17,8,SAFE,1,9,0
+Lexi Love,17,9,SAFE,1,10,0
+Lexi Love,17,10,SAFE,1,11,0
+Lexi Love,17,11,SAFE,1,12,0
+Lexi Love,17,12,WIN,3,15,0
+Lexi Love,17,13,SAFE,1,16,0
+Lexi Love,17,14,SAFE,1,17,0
+Lucky Starzzz,17,1,SAFE,1,1,0
+Lucky Starzzz,17,3,ELIM,-2,-1,0
+Lydia B Kollins,17,1,SAFE,1,1,0
+Lydia B Kollins,17,3,SAFE,1,2,0
+Lydia B Kollins,17,4,SAFE,1,3,0
+Lydia B Kollins,17,5,BTM,-1,2,0
+Lydia B Kollins,17,6,SAFE,1,3,0
+Lydia B Kollins,17,7,SAFE,1,4,0
+Lydia B Kollins,17,8,SAFE,1,5,0
+Lydia B Kollins,17,9,BTM,-1,4,0
+Lydia B Kollins,17,10,WIN,3,7,0
+Lydia B Kollins,17,11,ELIM,-2,5,0
+Onya Nurve,17,2,SAFE,1,1,1
+Onya Nurve,17,3,SAFE,1,2,1
+Onya Nurve,17,4,WIN,3,5,1
+Onya Nurve,17,5,SAFE,1,6,1
+Onya Nurve,17,6,SAFE,1,7,1
+Onya Nurve,17,7,WIN,3,10,1
+Onya Nurve,17,8,SAFE,1,11,1
+Onya Nurve,17,9,SAFE,1,12,1
+Onya Nurve,17,10,SAFE,1,13,1
+Onya Nurve,17,11,WIN,3,16,1
+Onya Nurve,17,12,WIN,3,19,1
+Onya Nurve,17,13,BTM,-1,18,1
+Onya Nurve,17,14,SAFE,1,19,1
+Sam Star,17,2,SAFE,1,1,0
+Sam Star,17,3,WIN,3,4,0
+Sam Star,17,4,SAFE,1,5,0
+Sam Star,17,5,SAFE,1,6,0
+Sam Star,17,6,SAFE,1,7,0
+Sam Star,17,7,SAFE,1,8,0
+Sam Star,17,8,WIN,3,11,0
+Sam Star,17,9,SAFE,1,12,0
+Sam Star,17,10,SAFE,1,13,0
+Sam Star,17,11,SAFE,1,14,0
+Sam Star,17,12,BTM,-1,13,0
+Sam Star,17,13,WIN,3,16,0
+Sam Star,17,14,BTM,-1,15,0
+Suzie Toot,17,1,WIN,3,3,0
+Suzie Toot,17,3,SAFE,1,4,0
+Suzie Toot,17,4,SAFE,1,5,0
+Suzie Toot,17,5,WIN,3,8,0
+Suzie Toot,17,6,SAFE,1,9,0
+Suzie Toot,17,7,SAFE,1,10,0
+Suzie Toot,17,8,SAFE,1,11,0
+Suzie Toot,17,9,SAFE,1,12,0
+Suzie Toot,17,10,SAFE,1,13,0
+Suzie Toot,17,11,SAFE,1,14,0
+Suzie Toot,17,12,SAFE,1,15,0
+Suzie Toot,17,13,SAFE,1,16,0
+Suzie Toot,17,14,ELIM,-2,14,0
+Suzie Toot,17,15,HIGH,2,16,0
